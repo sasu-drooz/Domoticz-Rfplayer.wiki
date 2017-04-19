@@ -15,7 +15,10 @@ Relancer Domoticz
 
 **# Configuration:**
 
-Dans Réglages>Matériel, vous trouverez le matériel RfPlayer, le sélectionner, puis:
+Dans Réglages>Matériel, vous trouverez le matériel RfPlayer, le sélectionner, 
+
+![](https://github.com/sasu-drooz/Domoticz-Rfplayer/blob/master/images/PluginRfPlayer.png)
+puis:
 
 Choisir un nom pour le plugin, 
 
