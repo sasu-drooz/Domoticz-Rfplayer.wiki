@@ -2,7 +2,7 @@
 
 * Avoir Domoticz installé sur le Canal _Beta_
 * Python 3.4 installé (nécessaire pour exécuter les plugins python)
-
+* Les plugins pythons fonctionnels (cf : https://www.domoticz.com/wiki/Using_Python_plugins)
 
 
 **# Installation :**
