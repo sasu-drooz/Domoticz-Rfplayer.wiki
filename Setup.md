@@ -36,9 +36,6 @@ Et enfin activer ou non le mode Debug.
 
 **# NB:**
 
-Actuellement, seul les capteurs de pluviométrie et le protocole X2D ne sont pas du tout supportés (en cours d'ajout)
-
-
 Pour les interrupteurs seuls les fonctions ON et OFF sont supportés, les fonctions ALL_ON/ALL_OFF et Dim restent à inclure
 
 
